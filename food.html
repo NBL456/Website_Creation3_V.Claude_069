@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="th">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>อาหาร | เที่ยวบ้านเรา</title>
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+		<link rel="stylesheet" href="style.css">
+	</head>
+<body data-page="food">
+	<header>
+		<p class="site-name">เที่ยวบ้านเรา</p>
+		<nav aria-label="เมนูหลัก">
+			<ul>
+				<a href="index.html">หน้าแรก</a>
+				<a href="places.html">ที่เที่ยว</a>
+				<a href="food.html">อาหาร</a>
+				<a href="plan.html">วางแผนเที่ยว</a>
+				<a href="travel.html">ข้อมูลการเดินทาง</a>
+				<a href="log-in.html">เข้าสู่ระบบ</a>
+			</ul>
+		</nav>
+	</header>
+	<main>
+		<h1>อาหารและของฝาก</h1>
+		<section class="card search-card" aria-labelledby="searchTitle">
+			<h2 id="searchTitle" class="h5 text-center mb-3">ค้นหาอาหารและของฝากตามอำเภอ</h2>
+			<form id="searchForm" class="row g-2">
+				<div class="col-12">
+					<label for="q" class="form-label">คำค้นหา</label>
+					<input id="q" type="search" class="form-control" placeholder="เช่น สับปะรด">
+				</div>
+				<div class="col-12">
+					<label for="district" class="form-label">อำเภอ</label>
+					<select id="district" class="form-select"></select>
+				</div>
+				<div class="col-12 d-flex gap-2 justify-content-center mt-3">
+					<button type="submit" class="btn btn-success px-4">ค้นหา</button>
+					<button type="reset" class="btn btn-outline-secondary">ล้างค่า</button>
+				</div>
+			</form>
+			<p id="count" class="small text-muted mt-3 mb-2" aria-live="polite"></p>
+			<div id="results" class="row g-3"></div>
+			<div id="moreWrap" class="text-center mt-3" hidden>
+				<button type="button" id="moreBtn" class="btn btn-success px-4">แสดงเพิ่มเติม</button>
+			</div>
+		</section>
+
+		<section class="card">
+			<h2>อาหารพื้นถิ่น</h2>
+			<p>แนะนำเมนูเด่นของชุมชน พร้อมบอกว่าหาซื้อได้ที่ไหน</p>
+			<center><img src="images/pic2.png" alt="รูปต่ายกาแฟโบราณ">
+			<h1>ร้านต่ายกาแฟโบราณ</h1></center>
+		</section>
+
+		<section class="card">
+			<h2>ของฝากจากชุมชน</h2>
+			<img src="images/market1.jpg">
+			<p>แนะนำผลิตภัณฑ์ท้องถิ่นและจุดจำหน่ายที่ผู้เดินทางแวะได้</p>
+			<a class="button" href="places.html">กลับไปดูแหล่งท่องเที่ยว</a>
+		</section>
+	</main>
+	<footer>
+		<p>ลัทธพล 069 · ใบงานฝึกปฏิบัติวิชาการสร้างเว็บไซต์ทางธุรกิจ</p>
+	</footer>
+	<script src="food-data.js"></script>
+	<script src="search-core.js"></script>
+</body>
+</html>
